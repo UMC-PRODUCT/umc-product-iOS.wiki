@@ -15,4 +15,7 @@
 **개발 운영**
 - [⚙️ Build & Run](Build-and-Run)
 - [🔀 Git Workflow](Git-Workflow)
+
+**팀**
+- [👥 Team](Team)
 - [🗂️ Release History](Release-History)

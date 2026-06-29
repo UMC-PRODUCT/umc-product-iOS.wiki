@@ -28,7 +28,8 @@
 | [Module Structure](Module-Structure) | Tuist(UMCApp) 모듈 구조, 의존성 방향 |
 | [Build & Run](Build-and-Run) | 빌드 명령, 시크릿 설정, 테스트 |
 | [Git Workflow](Git-Workflow) | 브랜치 전략, 커밋·PR·배포 규칙 |
-| [Release History](Release-History) | 기수별 팀 구성·신규 기능·운영 기록 |
+| [Team](Team) | 기수별 iOS 팀원 소개 (사진·역할·GitHub) |
+| [Release History](Release-History) | 기수별 신규 기능·운영 기록 |
 
 ## 🧭 한눈에 보기
 
