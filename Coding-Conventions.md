@@ -10,13 +10,16 @@
 2. **서버 응답 정수는 전 레이어 `String` 통일** — 서버가 모든 정수를 String으로 직렬화한다.
    Response DTO·Domain Model·Repository Protocol 파라미터까지 `String`. Int 변환은 연산 시점에만.
 3. **Response DTO는 synthesized Codable 금지** — custom `init(from:)` + `encode(to:)` 필수.
-   정수 필드는 `decode(Int.self)` 직접 호출 금지 → `decodeIntFlexibleIfPresent` 헬퍼 사용.
+   정수 필드는 `decode(Int.self)` 직접 호출 금지 → `import UMCFoundation` 후
+   `decodeIntFlexibleIfPresent` 등 공용 헬퍼 사용 (파일마다 다시 정의하지 않는다).
    (Request/Encodable DTO는 제외 — Int 그대로 OK) · 상세: [Networking](Networking)
 4. **모듈 간 노출 타입은 `public`** — Domain Model의 프로퍼티/이니셜라이저에 `public` 필수.
 5. **Mock 데이터는 `#if DEBUG` 가드** — 릴리스 빌드 미포함.
 6. **Network Router에 인라인 딕셔너리 금지** — 파라미터는 Query/Body DTO로 캡슐화. 상세: [Networking](Networking)
 7. **식별자에 의미 없는 숫자 접미사 금지** — `text1`/`btn2Color` 등 금지, 역할이 드러나는 이름 부여.
-8. **커밋 메시지에 `Co-Authored-By` 라인 절대 추가 금지.**
+8. **모든 Git/GitHub 산출물에 AI 작성 흔적(attribution) 금지** — 커밋 메시지·PR 제목/본문·
+   이슈 제목/본문·리뷰 코멘트 어디에도 `Co-Authored-By: Claude …`,
+   `🤖 Generated with [Claude Code](...)`, "AI-generated" 같은 문구를 넣지 않는다.
 9. **`AppProduct/`(레거시)는 `v2.2.0` 릴리즈 상태로 동결 — 절대 수정 금지.**
    모든 신규·유지보수·이식 작업은 `UMCApp/`(Tuist)에서만 수행한다.
 
@@ -73,4 +76,4 @@ fileprivate enum Constants {
 
 ---
 
-**관련 문서**: [Architecture](Architecture) · [Networking](Networking) · [Design System](Design-System)
+**관련 문서**: [Architecture](Architecture) · [Networking](Networking) · [Design System](Design-System) · [Git Workflow](Git-Workflow)

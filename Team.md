@@ -11,7 +11,7 @@
 | PL | iOS · PM | iOS | iOS |
 | [@jwon0523](https://github.com/jwon0523) | [@JEONG-J](https://github.com/JEONG-J) | [@alwn8918](https://github.com/alwn8918) | [@LeeYeJi546](https://github.com/LeeYeJi546) |
 
-## 🥈 2기 · 진행 예정
+## 🥈 2기 · 2026.03 – 진행 중
 
 | 제옹 / 정의찬 | 리버 / 이재원 | 소피 / 이예지 | 원 / 김동민 | 도도 / 김도연 |
 |:---:|:---:|:---:|:---:|:---:|
