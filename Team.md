@@ -6,7 +6,7 @@
 | 기수 | 기간 | 상태 |
 |------|------|------|
 | 🥇 1기 | 2025.12.27 – 2026.02.20 | 종료 |
-| 🥈 2기 | 2026.03 – 2026.08.22 | 종료 |
+| 🥈 2기 | 2026.03.10 – 2026.08.22 | 종료 |
 
 ## 🥇 1기 · 2025.12.27 – 2026.02.20 (종료)
 
@@ -18,7 +18,7 @@
 | PL | iOS · PM | iOS | iOS |
 | [@jwon0523](https://github.com/jwon0523) | [@JEONG-J](https://github.com/JEONG-J) | [@alwn8918](https://github.com/alwn8918) | [@LeeYeJi546](https://github.com/LeeYeJi546) |
 
-## 🥈 2기 · 2026.03 – 2026.08.22 (종료)
+## 🥈 2기 · 2026.03.10 – 2026.08.22 (종료)
 
 <img src="https://github.com/user-attachments/assets/de36bd93-9c6d-44cd-bbd1-2843103e878f" width="600" alt="iOS 2기 조직도">
 
