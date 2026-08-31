@@ -14,7 +14,7 @@
 
 | 리버 / 이재원 | 제옹 / 정의찬 | 마티 / 김미주 | 소피 / 이예지 |
 |:---:|:---:|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/a4ddee14-419e-41da-a89a-e2c2fb23a03f" width="200"> | <img src="https://github.com/user-attachments/assets/00ba6ec3-d252-4e93-b467-b0d0ba654fb4" width="200"> | <img src="https://github.com/user-attachments/assets/7842f405-80c3-4394-8978-617c020f47d5" width="200"> | <img src="https://github.com/user-attachments/assets/1749df32-f292-4613-916d-b88cf2390cd2" width="200"> |
+| <img src="https://github.com/user-attachments/assets/a4ddee14-419e-41da-a89a-e2c2fb23a03f" width="140"> | <img src="https://github.com/user-attachments/assets/00ba6ec3-d252-4e93-b467-b0d0ba654fb4" width="140"> | <img src="https://github.com/user-attachments/assets/7842f405-80c3-4394-8978-617c020f47d5" width="140"> | <img src="https://github.com/user-attachments/assets/1749df32-f292-4613-916d-b88cf2390cd2" width="140"> |
 | PL | iOS · PM | iOS | iOS |
 | [@jwon0523](https://github.com/jwon0523) | [@JEONG-J](https://github.com/JEONG-J) | [@alwn8918](https://github.com/alwn8918) | [@LeeYeJi546](https://github.com/LeeYeJi546) |
 
@@ -22,11 +22,11 @@
 
 <img src="https://github.com/user-attachments/assets/de36bd93-9c6d-44cd-bbd1-2843103e878f" width="600" alt="iOS 2기 조직도">
 
-| 제옹 / 정의찬 | 리버 / 이재원 | 소피 / 이예지 | 원 / 김동민 | 도도 / 김도연 |
-|:---:|:---:|:---:|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/00ba6ec3-d252-4e93-b467-b0d0ba654fb4" width="200"> | <img src="https://github.com/user-attachments/assets/a4ddee14-419e-41da-a89a-e2c2fb23a03f" width="200"> | <img src="https://github.com/user-attachments/assets/1749df32-f292-4613-916d-b88cf2390cd2" width="200"> | _사진 추후 추가_ | _사진 추후 추가_ |
-| PL | iOS | iOS | iOS | iOS |
-| [@JEONG-J](https://github.com/JEONG-J) | [@jwon0523](https://github.com/jwon0523) | [@LeeYeJi546](https://github.com/LeeYeJi546) | _추후 추가_ | _추후 추가_ |
+| 제옹 / 정의찬 | 리버 / 이재원 | 소피 / 이예지 | 원 / 김동민 |
+|:---:|:---:|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/00ba6ec3-d252-4e93-b467-b0d0ba654fb4" width="140"> | <img src="https://github.com/user-attachments/assets/a4ddee14-419e-41da-a89a-e2c2fb23a03f" width="140"> | <img src="https://github.com/user-attachments/assets/1749df32-f292-4613-916d-b88cf2390cd2" width="140"> | <img src="https://github.com/user-attachments/assets/52835c99-6475-4480-a1fd-d8d797aa56a8" width="140"> |
+| PL | iOS | iOS | iOS |
+| [@JEONG-J](https://github.com/JEONG-J) | [@jwon0523](https://github.com/jwon0523) | [@LeeYeJi546](https://github.com/LeeYeJi546) | [@GthingkingG](https://github.com/GthingkingG) |
 
 ---
 
