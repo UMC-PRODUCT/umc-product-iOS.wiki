@@ -1,9 +1,16 @@
 # Team (팀원 소개)
 
-> 기수별 iOS 팀원 구성. 사진·역할·GitHub 링크를 누적 관리합니다.
+> 기수별 iOS 조직도와 팀원 구성(사진·역할·GitHub)을 누적 관리합니다. README는 이 페이지를 인덱스로 겁니다.
 > 기수별 신규 기능·운영 기록은 [Release History](Release-History) 참고.
 
-## 🥇 1기 · 2025.12.27 – 2026.02.20
+| 기수 | 기간 | 상태 |
+|------|------|------|
+| 🥇 1기 | 2025.12.27 – 2026.02.20 | 종료 |
+| 🥈 2기 | 2026.03 – 2026.08.22 | 종료 |
+
+## 🥇 1기 · 2025.12.27 – 2026.02.20 (종료)
+
+<img src="https://github.com/user-attachments/assets/04b68ba4-27ab-4c0c-9f72-9a2c4c6e3f9e" width="600" alt="iOS 1기 조직도">
 
 | 리버 / 이재원 | 제옹 / 정의찬 | 마티 / 김미주 | 소피 / 이예지 |
 |:---:|:---:|:---:|:---:|
@@ -11,7 +18,9 @@
 | PL | iOS · PM | iOS | iOS |
 | [@jwon0523](https://github.com/jwon0523) | [@JEONG-J](https://github.com/JEONG-J) | [@alwn8918](https://github.com/alwn8918) | [@LeeYeJi546](https://github.com/LeeYeJi546) |
 
-## 🥈 2기 · 2026.03 – 진행 중
+## 🥈 2기 · 2026.03 – 2026.08.22 (종료)
+
+<img src="https://github.com/user-attachments/assets/de36bd93-9c6d-44cd-bbd1-2843103e878f" width="600" alt="iOS 2기 조직도">
 
 | 제옹 / 정의찬 | 리버 / 이재원 | 소피 / 이예지 | 원 / 김동민 | 도도 / 김도연 |
 |:---:|:---:|:---:|:---:|:---:|
