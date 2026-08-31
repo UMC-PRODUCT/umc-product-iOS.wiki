@@ -15,6 +15,7 @@
 #### 개발 운영
 - [⚙️ Build & Run](Build-and-Run)
 - [🔀 Git Workflow](Git-Workflow)
+- [🔒 Protected Paths](Protected-Paths)
 
 #### 도구
 - [🛰️ Stella · API 커버리지](Stella)

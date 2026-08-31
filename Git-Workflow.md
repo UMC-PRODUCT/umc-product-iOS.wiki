@@ -18,6 +18,7 @@ Git Flow + **연속 브랜치 파생** 지원
 - **PR 대기 중 작업**: 승인 대기 중 이전 브랜치에서 다음 브랜치 생성 가능
 - **동기화**: develop에서 merge 대신 `fetch + rebase` 사용
 - `main`/`develop` **직접 푸시 금지** — 반드시 PR을 통해 머지
+- 일부 경로는 PR에 **소유자 승인**이 필요하다 → [Protected Paths](Protected-Paths)
 
 ## 배포 브랜치 전략
 
@@ -109,4 +110,4 @@ Git Flow + **연속 브랜치 파생** 지원
 
 ---
 
-**관련 문서**: [Coding Conventions](Coding-Conventions) · [Build & Run](Build-and-Run)
+**관련 문서**: [Coding Conventions](Coding-Conventions) · [Build & Run](Build-and-Run) · [Protected Paths](Protected-Paths)

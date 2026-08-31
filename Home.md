@@ -15,6 +15,7 @@
 2. [Architecture](Architecture) — 계층 구조와 데이터 흐름 이해
 3. [Coding Conventions](Coding-Conventions) — 절대 규칙 9개 + 코딩 스타일
 4. [Git Workflow](Git-Workflow) — 브랜치·커밋·PR·이슈 규칙
+5. [Protected Paths](Protected-Paths) — 승인 없이 못 바꾸는 경로 (내 PR이 왜 안 머지되는지)
 
 ## 📚 문서 목록
 
@@ -28,6 +29,7 @@
 | [Module Structure](Module-Structure) | Tuist(UMCApp) 모듈 구조, 의존성 방향 |
 | [Build & Run](Build-and-Run) | 빌드 명령, 시크릿 설정, 테스트, CI |
 | [Git Workflow](Git-Workflow) | 브랜치 전략, 커밋·PR·이슈·배포 규칙 |
+| [Protected Paths](Protected-Paths) | CODEOWNERS·ruleset — 소유자 승인이 필요한 경로와 그 이유 |
 | [Stella · API 커버리지](Stella) | Moya Router ↔ OpenAPI 커버리지 추적 도구 (apicov CLI · stella GUI) |
 | [Team](Team) | 기수별 iOS 팀원 소개 (사진·역할·GitHub) |
 | [Release History](Release-History) | 기수별 신규 기능·운영 기록 |
