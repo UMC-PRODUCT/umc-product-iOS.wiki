@@ -7,6 +7,7 @@
 |------|------|------|
 | 🥇 1기 | 2025.12.27 – 2026.02.20 | 종료 |
 | 🥈 2기 | 2026.03.10 – 2026.08.22 | 종료 |
+| 🥉 3기 | 2026.09.05 – | 진행 중 |
 
 <details>
 <summary><b>🥇 1기 · 2025.12.27 – 2026.02.20 (종료)</b></summary>
@@ -21,7 +22,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>🥈 2기 · 2026.03.10 – 2026.08.22 (종료)</b></summary>
 
 <img src="https://github.com/user-attachments/assets/de36bd93-9c6d-44cd-bbd1-2843103e878f" width="600" alt="iOS 2기 조직도">
@@ -31,6 +32,19 @@
 | <img src="https://github.com/user-attachments/assets/00ba6ec3-d252-4e93-b467-b0d0ba654fb4" width="140"> | <img src="https://github.com/user-attachments/assets/a4ddee14-419e-41da-a89a-e2c2fb23a03f" width="140"> | <img src="https://github.com/user-attachments/assets/1749df32-f292-4613-916d-b88cf2390cd2" width="140"> | <img src="https://github.com/user-attachments/assets/52835c99-6475-4480-a1fd-d8d797aa56a8" width="140"> |
 | PL | iOS | iOS | iOS |
 | [@JEONG-J](https://github.com/JEONG-J) | [@jwon0523](https://github.com/jwon0523) | [@LeeYeJi546](https://github.com/LeeYeJi546) | [@GthingkingG](https://github.com/GthingkingG) |
+
+</details>
+
+<details open>
+<summary><b>🥉 3기 · 2026.09.05 – 진행 중</b></summary>
+
+_조직도 이미지 추후 추가_
+
+| 이름 / 실명 | 이름 / 실명 |
+|:---:|:---:|
+| _사진 추후 추가_ | _사진 추후 추가_ |
+| PL | iOS |
+| _추후 추가_ | _추후 추가_ |
 
 </details>
 
