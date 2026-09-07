@@ -184,4 +184,4 @@ public actor StompConnection {
 
 ---
 
-**관련 문서**: [Coding Conventions](Coding-Conventions) · [Error Handling](Error-Handling) · [Stella · API 커버리지](Stella)
+**관련 문서**: [Coding Conventions](Coding-Conventions) · [Error Handling](Error-Handling) · [Stella · API 커버리지](https://github.com/UMC-PRODUCT/umc-product-stella/wiki)

@@ -106,7 +106,7 @@ Git Flow + **연속 브랜치 파생** 지원
 | 워크플로 | 트리거 | 하는 일 |
 |----------|--------|---------|
 | `tuist-ci.yml` | `develop`/PR | Secrets 복원·검증 → mise/Tuist 설치 → `make generate` → `make test` → Discord 알림 |
-| `api-coverage.yml` | 스케줄/수동 | Stella `apicov`로 API 커버리지 리포트 생성 |
+| `api-coverage.yml` | 스케줄/수동 | 별도 레포의 Stella `apicov`를 체크아웃해 API 커버리지 리포트 생성 |
 
 ---
 

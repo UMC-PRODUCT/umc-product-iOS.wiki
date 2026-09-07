@@ -139,8 +139,8 @@ make test-network               # CoreNetwork 단위 + (서버 살아있으면) 
 
 ### `api-coverage.yml` — API 커버리지
 
-매주 월요일 00:00 UTC · `develop` 푸시(Stella/Router 변경 시) · 수동 실행.
-자세한 내용은 [Stella · API 커버리지](Stella) 참고.
+매주 월요일 00:00 UTC · `develop` 푸시(Router 변경 시) · 수동 실행.
+스캐너인 Stella 는 별도 레포에서 체크아웃해 씁니다 — 자세한 내용은 [Stella Wiki](https://github.com/UMC-PRODUCT/umc-product-stella/wiki) 참고.
 
 ## AppProduct (레거시 · 동결)
 

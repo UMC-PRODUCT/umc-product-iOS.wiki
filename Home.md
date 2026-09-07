@@ -30,7 +30,7 @@
 | [Build & Run](Build-and-Run) | 빌드 명령, 시크릿 설정, 테스트, CI |
 | [Git Workflow](Git-Workflow) | 브랜치 전략, 커밋·PR·이슈·배포 규칙 |
 | [Protected Paths](Protected-Paths) | CODEOWNERS·ruleset — 소유자 승인이 필요한 경로와 그 이유 |
-| [Stella · API 커버리지](Stella) | Moya Router ↔ OpenAPI 커버리지 추적 도구 (apicov CLI · stella GUI) |
+| [Stella · API 커버리지](https://github.com/UMC-PRODUCT/umc-product-stella/wiki) ↗ | Moya Router ↔ OpenAPI 커버리지 추적 도구 (apicov CLI · stella GUI) — 별도 레포 |
 | [Team](Team) | 기수별 iOS 팀원 소개 (사진·역할·GitHub) |
 | [Release History](Release-History) | 기수별 신규 기능·운영 기록 |
 

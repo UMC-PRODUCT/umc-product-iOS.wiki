@@ -18,7 +18,7 @@
 - [🔒 Protected Paths](Protected-Paths)
 
 #### 도구
-- [🛰️ Stella · API 커버리지](Stella)
+- [🛰️ Stella · API 커버리지](https://github.com/UMC-PRODUCT/umc-product-stella/wiki) ↗
 
 #### 팀
 - [👥 Team](Team)
